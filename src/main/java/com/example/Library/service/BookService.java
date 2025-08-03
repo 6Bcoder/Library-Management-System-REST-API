@@ -1,0 +1,14 @@
+package com.example.Library.service;
+
+import com.example.Library.model.Book;
+
+import java.util.List;
+
+public interface BookService {
+    List<Book> getAllBooks();
+    Book getBookById(Long id);
+    void saveBook(Book book);
+    void deleteBook(Long id);
+    List<Book> searchBooks(String keyword);
+    List<Book> getAvailableBooks();
+}
